@@ -385,7 +385,7 @@ input,select{font-family:inherit}
 .top-card.podium-3 .top-card-badge{background:linear-gradient(135deg,#d97706,#b45309)}
 @media(max-width:900px){.top-card.podium-1{transform:scale(1);order:0}.top-card.podium-2{order:1}.top-card.podium-3{order:2}}
 .prep-card.coup-de-coeur-card{border:2px solid var(--blue);background:linear-gradient(180deg,var(--blue-50) 0%,#fff 40%);position:relative}
-.prep-card.coup-de-coeur-card::after{content:'Coup de coeur';position:absolute;top:12px;right:12px;background:var(--blue);color:#fff;font-size:10px;font-weight:800;padding:3px 10px;border-radius:12px;text-transform:uppercase;letter-spacing:0.5px}
+.prep-card.coup-de-coeur-card::after{content:'Contenu partenaire';position:absolute;top:12px;right:12px;background:var(--blue);color:#fff;font-size:10px;font-weight:800;padding:3px 10px;border-radius:12px;text-transform:uppercase;letter-spacing:0.5px}
 .prep-card.coup-de-coeur-card:hover{border-color:var(--blue-dark);box-shadow:0 8px 30px rgba(4,107,210,0.18)}
 
 /* How step medical design */
@@ -514,7 +514,7 @@ input,select{font-family:inherit}
       <span style="top:50%;right:12%" data-ic="graduationCap"></span>
     </div>
     <div class="container" style="position:relative;z-index:1">
-      <div style="display:inline-flex;align-items:center;gap:8px;background:var(--green-light);color:#059669;font-size:13px;font-weight:700;padding:6px 16px;border-radius:20px;margin-bottom:20px"><span data-ic="heartPulse" data-s="14"></span> Comparateur gratuit et indépendant</div>
+      <div style="display:inline-flex;align-items:center;gap:8px;background:var(--green-light);color:#059669;font-size:13px;font-weight:700;padding:6px 16px;border-radius:20px;margin-bottom:20px"><span data-ic="heartPulse" data-s="14"></span> Comparateur 100 % gratuit</div>
       <h1>Toutes les prépas médecine,<br><em>au même endroit.</em></h1>
       <p>Compare plus de 30 prépas médecine en France. PASS, LAS, Terminale Santé : trouve celle qui te correspond.</p>
       <div class="hero-search">
@@ -611,7 +611,7 @@ input,select{font-family:inherit}
         <div class="stat-item"><div class="num">30+</div><div class="label">Prépas comparées</div></div>
         <div class="stat-item"><div class="num">20+</div><div class="label">Villes couvertes</div></div>
         <div class="stat-item"><div class="num">70%</div><div class="label">Taux moyen de réussite</div></div>
-        <div class="stat-item"><div class="num">100%</div><div class="label">Gratuit et indépendant</div></div>
+        <div class="stat-item"><div class="num">100%</div><div class="label">Gratuit</div></div>
       </div>
       <div style="text-align:center;margin-top:32px">
         <button class="cta-green" onclick="openModal()" style="background:#fff;color:var(--blue);font-size:16px;padding:16px 36px"><span data-ic="phone" data-s="18"></span> Demander un conseil gratuit</button>
@@ -864,15 +864,15 @@ input,select{font-family:inherit}
       <div>
         <h4>Contact</h4>
         <a href="mailto:contact@prepamedecine.fr">contact@prepamedecine.fr</a>
-        <a href="#">Mentions légales</a>
-        <a href="#">Politique de confidentialité</a>
+        <a href="/mentions-legales/">Mentions légales</a>
+        <a href="/politique-confidentialite/">Politique de confidentialité</a>
       </div>
     </div>
     <div style="text-align:center;padding:32px 0;border-bottom:1px solid rgba(255,255,255,0.1);margin-bottom:24px">
       <p style="font-size:18px;font-weight:700;margin-bottom:12px"><span data-ic="phone" data-s="18"></span> Besoin d'aide pour choisir ta prépa ?</p>
       <button class="cta-green" onclick="openModal()" style="font-size:16px;padding:16px 36px">Être rappelé gratuitement <span data-ic="arrowRight" data-s="16"></span></button>
     </div>
-    <div class="footer-bottom">&copy; 2025 PrépaMédecine.fr — Tous droits réservés</div>
+    <div class="footer-bottom">&copy; 2025 PrépaMédecine.fr — Tous droits réservés · Site édité par DIPLOMA SANTÉ (SAS)</div>
   </div>
 </footer>
 
@@ -993,7 +993,7 @@ let PREPAS = [
     featured:true,
     coupDeCoeur:true,
     extraSections:[
-      {title:"Pourquoi Diploma Santé est notre coup de coeur",blocks:[
+      {title:"Pourquoi nous mettons en avant Diploma Santé",blocks:[
         {t:"Des résultats exceptionnels et vérifiables",d:"79% d'admis en médecine et 91% en pharmacie : Diploma Santé affiche des résultats parmi les plus élevés de France, vérifiés chaque année. Ce n'est pas un chiffre marketing mais une réalité mesurée sur les promotions successives."},
         {t:"Un fondateur major de PACES",d:"Benjamin Haddad, fondateur de Diploma, est lui-même ancien major de PACES. Cette connaissance intime des épreuves et des exigences garantit une méthode calibrée au plus près de la réalité des concours."},
         {t:"Un encadrement humain incomparable",d:"Chaque étudiant bénéficie d'un coaching individuel avec un tuteur Hermione Médecine certifié. Entretiens réguliers, bilans personnalisés, accompagnement dans la gestion du stress et de la motivation."},
@@ -1745,7 +1745,7 @@ function renderTopPrepas() {
   grid.innerHTML = featured.map((p, i) => `
     <div class="top-card${p.coupDeCoeur?' coup-de-coeur':''} podium-${i+1}" onclick="location.href='/prepa/${p.id}/'">
       <div class="top-card-header">
-        <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px"><div class="top-card-badge">${p.coupDeCoeur?ic('heartPulse',12)+' Coup de coeur':'#'+(i+1)}</div><h3 style="margin:0">${p.name}</h3></div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px"><div class="top-card-badge">${p.coupDeCoeur?ic('heartPulse',12)+' Contenu partenaire':'#'+(i+1)}</div><h3 style="margin:0">${p.name}</h3></div>
         <div class="location">${ic('mapPin',14)} ${p.ville}</div>
         <div class="top-stars-row" style="margin-top:8px">${renderStars(p.note)}</div>
       </div>
@@ -1809,7 +1809,7 @@ function renderPrepasGrid(filtered) {
 function renderDetail(p) {
   document.getElementById('detailContent').innerHTML = `
     <div class="section-med-badge" style="margin-bottom:16px">${ic('heartPulse',14)} Fiche détaillée</div>
-    ${p.coupDeCoeur?'<div style="display:inline-flex;align-items:center;gap:6px;background:var(--blue);color:#fff;font-size:13px;font-weight:800;padding:8px 18px;border-radius:20px;margin-bottom:16px">'+ic('heartPulse',16)+' Coup de coeur PrépaMédecine</div>':''}
+    ${p.coupDeCoeur?'<div style="display:inline-flex;align-items:center;gap:6px;background:var(--blue);color:#fff;font-size:13px;font-weight:800;padding:8px 18px;border-radius:20px;margin-bottom:16px">'+ic('heartPulse',16)+' Contenu partenaire</div><p style="font-size:13px;color:var(--text-muted);margin:0 0 16px">Diploma Santé est mise en avant en tant que prépa partenaire. Ce site est édité par DIPLOMA SANTÉ.</p>':''}
     <div class="detail-hero"${p.coupDeCoeur?' style="border:2px solid var(--blue);background:linear-gradient(135deg,var(--blue-50),#fff)"':''}>
       <div style="display:flex;align-items:center;gap:16px;margin-bottom:8px">${logoImg(p.id,52)}<h1 style="margin:0">${p.name}</h1></div>
       <div class="tagline">${p.intro}</div>
