@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PrépaMédecine — Comparateur de prépas médecine en France</title>
-<meta name="description" content="Comparez les meilleures prépas médecine en France : PASS, LAS, Terminale Santé. Trouvez la prépa qui vous correspond parmi 30+ établissements.">
+<meta name="description" content="Comparez les prépas médecine en France : PASS, LAS, Terminale Santé. Trouvez la prépa qui vous correspond parmi 30+ établissements.">
   <meta property="og:title" content="PrépaMédecine — Comparateur de prépas médecine en France">
-  <meta property="og:description" content="Comparez les meilleures prépas médecine en France : PASS, LAS, Terminale Santé. Trouvez la prépa qui vous correspond parmi 30+ établissements.">
+  <meta property="og:description" content="Comparez les prépas médecine en France : PASS, LAS, Terminale Santé. Trouvez la prépa qui vous correspond parmi 30+ établissements.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://prepamedecine.fr/">
   <meta property="og:image" content="https://prepamedecine.fr/og-image.svg">
@@ -14,7 +14,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="PrépaMédecine — Comparateur de prépas médecine en France">
-  <meta name="twitter:description" content="Comparez les meilleures prépas médecine en France : PASS, LAS, Terminale Santé.">
+  <meta name="twitter:description" content="Comparez les prépas médecine en France : PASS, LAS, Terminale Santé.">
   <meta name="twitter:image" content="https://prepamedecine.fr/og-image.svg">
 <link rel="canonical" href="https://prepamedecine.fr">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
@@ -366,13 +366,6 @@ input,select{font-family:inherit}
 .top-card.coup-de-coeur .top-card-badge{background:rgba(255,255,255,0.25);color:#fff;border:1px solid rgba(255,255,255,0.4);width:auto;height:auto;border-radius:20px;padding:6px 14px;gap:4px;font-size:11px;text-transform:uppercase;letter-spacing:0.5px;white-space:nowrap}
 .top-card.coup-de-coeur .top-card-header::after{color:#fff;opacity:0.1}
 /* Podium layout */
-.top-card.podium-1{transform:scale(1.04);z-index:2;order:2;box-shadow:0 12px 40px rgba(4,107,210,0.18)}
-.top-card.podium-2{order:1;opacity:.95}
-.top-card.podium-3{order:3;opacity:.95}
-.top-card.podium-1:not(.coup-de-coeur) .top-card-badge{width:38px;height:38px;font-size:14px;background:linear-gradient(135deg,#f59e0b,#f97316);box-shadow:0 2px 8px rgba(245,158,11,0.4)}
-.top-card.podium-2 .top-card-badge{background:linear-gradient(135deg,#94a3b8,#64748b)}
-.top-card.podium-3 .top-card-badge{background:linear-gradient(135deg,#d97706,#b45309)}
-@media(max-width:900px){.top-card.podium-1{transform:scale(1);order:0}.top-card.podium-2{order:1}.top-card.podium-3{order:2}}
 .prep-card.coup-de-coeur-card{border:2px solid var(--blue);background:linear-gradient(180deg,var(--blue-50) 0%,#fff 40%);position:relative}
 .prep-card.coup-de-coeur-card::after{content:'Contenu partenaire';position:absolute;top:12px;right:12px;background:var(--blue);color:#fff;font-size:10px;font-weight:800;padding:3px 10px;border-radius:12px;text-transform:uppercase;letter-spacing:0.5px}
 .prep-card.coup-de-coeur-card:hover{border-color:var(--blue-dark);box-shadow:0 8px 30px rgba(4,107,210,0.18)}
@@ -566,26 +559,6 @@ input,select{font-family:inherit}
   <!-- PULSE SEPARATOR -->
   <div class="pulse-separator"><svg class="pulse-line" viewBox="0 0 400 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 20H120L140 5L160 35L180 5L200 35L220 20H400" stroke="#046bd2" stroke-width="2"/></svg></div>
 
-  <!-- TOP PREPAS -->
-  <section class="top-prepas medical-bg">
-    <div class="deco-icons">
-      <span style="top:10%;left:4%" data-ic="clipboard"></span>
-      <span style="top:80%;right:3%" data-ic="stethoscope"></span>
-      <span style="top:50%;left:2%" data-ic="pill"></span>
-      <span style="top:20%;right:6%" data-ic="bookOpen"></span>
-    </div>
-    <div class="container">
-      <div class="section-header center">
-        <div class="section-med-badge"><span data-ic="heartPulse" data-s="14"></span> Classement 2025</div>
-        <div class="section-tag">Top prépas 2025</div>
-        <h2 class="section-title">Les prépas en tête de comparatif</h2>
-        <p class="section-desc">Classement selon des critères identiques pour toutes les fiches (détail ci-dessous). Les prépas partenaires sont signalées.</p>
-        <div class="medical-line"></div>
-      </div>
-      <div class="top-grid" id="topGrid"></div>
-      <p style="max-width:720px;margin:28px auto 0;text-align:center;font-size:13px;line-height:1.65;color:var(--text-muted)">Méthode de classement : (1) les prépas partenaires signalées sont présentées en tête, (2) puis résultats déclarés par l’établissement, (3) couverture pédagogique. Les taux de réussite affichés sont ceux communiqués par les prépas&nbsp;; ils ne sont pas audités par prepamedecine.fr. Ce site est édité par DIPLOMA SANTÉ.</p>
-    </div>
-  </section>
 
   <!-- STATS -->
   <section class="stats-banner medical-bg">
@@ -862,7 +835,7 @@ input,select{font-family:inherit}
       <p style="font-size:18px;font-weight:700;margin-bottom:12px"><span data-ic="phone" data-s="18"></span> Besoin d'aide pour choisir ta prépa ?</p>
       <button class="cta-green" onclick="openModal()" style="font-size:16px;padding:16px 36px">Être rappelé gratuitement <span data-ic="arrowRight" data-s="16"></span></button>
     </div>
-    <div class="footer-method" style="max-width:860px;margin:0 auto;padding:28px 0;border-bottom:1px solid rgba(255,255,255,0.1);margin-bottom:24px;font-size:13px;line-height:1.65;color:rgba(255,255,255,0.72);text-align:left"><p style="font-size:15px;font-weight:800;color:#fff;margin:0 0 10px">Comment fonctionne ce comparateur&nbsp;?</p><ul style="margin:0;padding-left:18px;list-style:disc"><li style="margin-bottom:6px"><strong style="color:#fff">31 prépas référencées</strong>, présentées sur des fiches au format identique (formules, filières, villes, tarifs, résultats).</li><li style="margin-bottom:6px"><strong style="color:#fff">Partenaires en tête&nbsp;:</strong> les prépas partenaires, signalées par la mention «&nbsp;Contenu partenaire&nbsp;», sont affichées en premier. C’est le cas de DIPLOMA SANTÉ, éditeur du site.</li><li style="margin-bottom:6px"><strong style="color:#fff">Critères de classement&nbsp;:</strong> après les partenaires, les prépas sont classées selon les résultats déclarés par l’établissement et la couverture pédagogique (filières et formats proposés).</li><li style="margin-bottom:6px"><strong style="color:#fff">Référencement non payant&nbsp;:</strong> aucune prépa ne paie pour figurer sur le site ni pour obtenir une meilleure position.</li><li><strong style="color:#fff">Résultats déclarés&nbsp;:</strong> les taux de réussite sont communiqués par les établissements et ne sont pas audités par prepamedecine.fr. <a href="/mentions-legales/" style="color:#6ba3e8;display:inline">En savoir plus</a></li></ul></div><div class="footer-bottom">&copy; 2025 PrépaMédecine.fr — Tous droits réservés · Site édité par DIPLOMA SANTÉ (SAS)</div>
+    <div class="footer-method" style="max-width:860px;margin:0 auto;padding:28px 0;border-bottom:1px solid rgba(255,255,255,0.1);margin-bottom:24px;font-size:13px;line-height:1.65;color:rgba(255,255,255,0.72);text-align:left"><p style="font-size:15px;font-weight:800;color:#fff;margin:0 0 10px">Comment fonctionne ce comparateur&nbsp;?</p><ul style="margin:0;padding-left:18px;list-style:disc"><li style="margin-bottom:6px"><strong style="color:#fff">31 prépas référencées</strong>, présentées sur des fiches au format identique (formules, filières, villes, tarifs, résultats).</li><li style="margin-bottom:6px"><strong style="color:#fff">Aucun classement&nbsp;:</strong> les prépas ne sont ni notées ni classées. Les prépas partenaires, signalées par la mention «&nbsp;Contenu partenaire&nbsp;», sont affichées en premier (c’est le cas de DIPLOMA SANTÉ, éditeur du site), les autres par ordre alphabétique.</li><li style="margin-bottom:6px"><strong style="color:#fff">Référencement non payant&nbsp;:</strong> aucune prépa ne paie pour figurer sur le site ni pour être mise en avant.</li><li><strong style="color:#fff">Résultats déclarés&nbsp;:</strong> les taux de réussite sont communiqués par les établissements et ne sont pas audités par prepamedecine.fr. <a href="/mentions-legales/" style="color:#6ba3e8;display:inline">En savoir plus</a></li></ul></div><div class="footer-bottom">&copy; 2025 PrépaMédecine.fr — Tous droits réservés · Site édité par DIPLOMA SANTÉ (SAS)</div>
   </div>
 </footer>
 
@@ -1711,45 +1684,12 @@ function handleHash() {
 window.addEventListener('hashchange', handleHash);
 
 /* ============ RENDER FUNCTIONS ============ */
-function renderTopPrepas() {
-  /* Podium = 3 premières prépas selon les critères publiés (voir sortPrepas) */
-  const featured = sortPrepas(PREPAS).slice(0,3);
-  const grid = document.getElementById('topGrid');
-  grid.innerHTML = featured.map((p, i) => `
-    <div class="top-card${p.coupDeCoeur?' coup-de-coeur':''} podium-${i+1}" onclick="location.href='/prepa/${p.id}/'">
-      <div class="top-card-header">
-        <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px"><div class="top-card-badge">${p.coupDeCoeur?ic('heartPulse',12)+' Contenu partenaire':'#'+(i+1)}</div><h3 style="margin:0">${p.name}</h3></div>
-        <div class="location">${ic('mapPin',14)} ${p.ville}</div>
-      </div>
-      <div class="top-card-body">
-        <div class="top-card-stats">
-          ${p.stats.slice(0,3).map(s => `<div class="top-stat"><div class="val">${s.val}</div><div class="lbl">${s.lbl}</div></div>`).join('')}
-        </div>
-        <p style="font-size:11px;color:var(--text-light);margin:0 0 12px;line-height:1.4">Taux déclarés par l’établissement</p>
-        <div class="top-card-tags">
-          ${p.tags.slice(0,4).map(t => `<span class="tag">${t}</span>`).join('')}
-        </div>
-        <div class="top-card-cta">Voir la fiche &rarr;</div>
-      </div>
-    </div>
-  `).join('');
-}
 
-/* Taux de réussite déclaré -> nombre (borne basse si fourchette ; 0 si absent ou si ce n'est pas un taux de réussite) */
-function tauxValue(t) {
-  if(!t || /satisfaction/i.test(t)) return 0;
-  var m = String(t).replace(/,/g, '.').match(/(\d+(?:\.\d+)?)\s*(?:-\s*\d+(?:\.\d+)?\s*)?%/);
-  return m ? parseFloat(m[1]) : 0;
-}
 
-/* Critères publiés : (1) partenaires signalés en tête, (2) résultats déclarés par l'établissement,
-   (3) couverture pédagogique (nb de filières).
-   Égalité parfaite : ordre alphabétique. */
+/* Ordre d'affichage : prépas partenaires (signalées) d'abord, puis ordre alphabétique. Aucun classement. */
 function sortPrepas(arr) {
   return arr.slice().sort((a,b) =>
     ((b.coupDeCoeur?1:0) - (a.coupDeCoeur?1:0)) ||
-    (tauxValue(b.taux) - tauxValue(a.taux)) ||
-    ((b.filieres||[]).length - (a.filieres||[]).length) ||
     a.name.localeCompare(b.name)
   );
 }
@@ -2080,14 +2020,12 @@ async function loadPrepasFromSupabase() {
         extraSections: p.extra_sections || [],
         featured: p.featured || false, coupDeCoeur: p.coup_de_coeur || false
       }));
-      renderTopPrepas();
       renderPrepasGrid();
       populateFilters();
     }
   } catch(e) { console.warn('Fallback prepas statiques', e); }
 }
 
-renderTopPrepas();
 renderPrepasGrid();
 renderFAQ();
 renderConseils();
